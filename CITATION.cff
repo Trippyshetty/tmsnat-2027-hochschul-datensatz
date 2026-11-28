@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Bitte zitieren Sie diesen offenen Hochschul-Datensatz wie folgt:"
+title: "TMSnat 2027 & AdH/ZEQ-Auswahlsatzungen aller 38 staatlichen Medizin-Fakultäten in Deutschland"
+version: "1.0.0"
+doi: "10.5281/zenodo.24613730"
+date-released: 2026-11-28
+url: "https://zukoai.de/datensatz"
+repository-code: "https://github.com/Trippyshetty/tmsnat-2027-hochschul-datensatz"
+license: CC-BY-4.0
+authors:
+  - family-names: "Shetty"
+    given-names: "Shashank Narayan"
+    affiliation: "ZukoAI (https://zukoai.de)"
+keywords:
+  - TMSnat
+  - Medizinstudium
+  - Hochschulstart
+  - AdH-Rechner
+  - Open Educational Resources
