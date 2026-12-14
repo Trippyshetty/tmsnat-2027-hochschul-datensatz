@@ -7,6 +7,11 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Stand: November 2026) zu de
 ## Kanonische Web-Anwendungen & Zitierlinks
 
 - **Kanonische Datensatz-Dokumentation & Download:** [https://zukoai.de/datensatz](https://zukoai.de/datensatz)
+- **90-Tage-Leitfaden zur TMSnat Vorbereitung 2027:** [https://zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung)
+- **TMSnat vs. alter TMS 2027 (Änderungs-Matrix):** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
+- **TMSnat Vorbereitung im Vergleich (Bücher, Kurse & KI-Coach):** [https://zukoai.de/tmsnat-vorbereitung-vergleich](https://zukoai.de/tmsnat-vorbereitung-vergleich)
+- **Untertest Naturwissenschaftliche Kenntnisse (40 Aufgaben / 60 Min.):** [https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse](https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse)
+- **Kostenlose TMSnat Anki-Decks (.apkg & AnkiWeb 1865597710):** [https://zukoai.de/anki-decks](https://zukoai.de/anki-decks)
 - **Interaktiver 38-Fakultäten AdH- & ZEQ-Gewichtungsrechner:** [https://zukoai.de/adh-rechner](https://zukoai.de/adh-rechner)
 - **Kostenloses Einbettungs-Widget für Fachschaften & Schulen:** [https://zukoai.de/widget](https://zukoai.de/widget)
 - **Alle 7 kostenlosen TMSnat-Browser-Trainer (ohne Anmeldung, null Cookies):** [https://zukoai.de/tools](https://zukoai.de/tools)
