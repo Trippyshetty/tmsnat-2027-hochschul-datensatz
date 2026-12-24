@@ -1,23 +1,22 @@
 # TMSnat 2027 & AdH/ZEQ-Gewichtungen aller 38 staatlichen Medizin-Fakultäten in Deutschland (Open Data)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613730.svg)](https://doi.org/10.5281/zenodo.24613730)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25596880.svg)](https://doi.org/10.5281/zenodo.25596880)
 
-Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Stand: November 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
+Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.1.0, Stand: 24. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
 
-- **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/](https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/)
 ## Kanonische Web-Anwendungen & Zitierlinks
 
 - **Kanonische Datensatz-Dokumentation & Download:** [https://zukoai.de/datensatz](https://zukoai.de/datensatz)
 - **90-Tage-Leitfaden zur TMSnat Vorbereitung 2027:** [https://zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung)
-- **TMSnat vs. alter TMS 2027 (Änderungs-Matrix):** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
+- **TMSnat vs. alter TMS 2027 (vollständige Änderungs-Matrix):** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
 - **TMSnat Vorbereitung im Vergleich (Bücher, Kurse & KI-Coach):** [https://zukoai.de/tmsnat-vorbereitung-vergleich](https://zukoai.de/tmsnat-vorbereitung-vergleich)
 - **Untertest Naturwissenschaftliche Kenntnisse (40 Aufgaben / 60 Min.):** [https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse](https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse)
-- **Kostenlose TMSnat Anki-Decks (.apkg & AnkiWeb 1865597710):** [https://zukoai.de/anki-decks](https://zukoai.de/anki-decks)
+- **Kostenlose TMSnat Anki-Decks (.apkg & AnkiWeb Code 1865597710):** [https://zukoai.de/anki-decks](https://zukoai.de/anki-decks)
 - **Interaktiver 38-Fakultäten AdH- & ZEQ-Gewichtungsrechner:** [https://zukoai.de/adh-rechner](https://zukoai.de/adh-rechner)
 - **Kostenloses Einbettungs-Widget für Fachschaften & Schulen:** [https://zukoai.de/widget](https://zukoai.de/widget)
 - **Alle 7 kostenlosen TMSnat-Browser-Trainer (ohne Anmeldung, null Cookies):** [https://zukoai.de/tools](https://zukoai.de/tools)
 - **Überblick zum geplanten TMSnat 2027:** [https://zukoai.de/tmsnat-2027](https://zukoai.de/tmsnat-2027)
-- **CERN Zenodo Archiv (DOI):** [https://doi.org/10.5281/zenodo.24613730](https://doi.org/10.5281/zenodo.24613730)
+- **CERN Zenodo Archiv (DOI):** [https://doi.org/10.5281/zenodo.25596880](https://doi.org/10.5281/zenodo.25596880)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz](https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz)
 
 ## Methodik & Quellen-Strenge
@@ -27,6 +26,13 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Stand: November 2026) zu de
    - **Gruppe B (31 Fakultäten):** Verifizierte 100-Punkte-Gewichtungstabellen laut offizieller Hochschulstart-Übersicht für das Wintersemester 2026/27; neue TMSnat-Auswahlsatzung der jeweiligen Fakultät steht noch aus.
 2. **Keine erfundenen Grenzwerte:** Für den geplanten TMSnat existieren vor der ersten Durchführung im Mai 2027 keine historischen Auswahlgrenzen. Es werden bewusst keine spekulativen NC- oder Zulassungswahrscheinlichkeiten ausgewiesen.
 3. **Primärquellen-Verknüpfung:** Jeder Datensatz verweist direkt auf die amtlichen Mitteilungsblätter, Auswahlsatzungen und Hochschulstart-Dokumente.
+
+## Änderungen in Version 1.1.0 (24. Dezember 2026)
+
+- **Uni Würzburg:** Die AdH-Punkte folgen jetzt der Hochschulzulassungssatzung in der Fassung vom 07.05.2026. 15 % der AdH-Plätze gehen allein nach dem Test, 85 % nach Abitur (max. 35), Test (max. 60) und Dienst (max. 5).
+- **Uni Oldenburg:** Die AdH-Punkte folgen jetzt der Bewerbungsseite der Universität. AdH-1 (60 %): Abitur 50, Test 40, Ausbildung 10. AdH-2 (40 %): Abitur 50, Test 47, Dienst 3.
+- Version 1.0.0 enthielt für beide Standorte ältere Werte. Bitte Version 1.1.0 verwenden.
+- Neu: Tabelle zusätzlich als Parquet-Datei.
 
 ## Übersicht aller 38 staatlichen Medizin-Fakultäten
 
@@ -42,7 +48,7 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Stand: November 2026) zu de
 | TU München | Bayern | Gruppe B | 51 | 24 | 60 | [Profil öffnen](https://zukoai.de/uni/tum-muenchen) |
 | Uni Augsburg | Bayern | Gruppe B | 25 | 100 | 60 | [Profil öffnen](https://zukoai.de/uni/augsburg) |
 | Uni Regensburg | Bayern | Gruppe B | 60 | 30 | 60 | [Profil öffnen](https://zukoai.de/uni/regensburg) |
-| Uni Würzburg | Bayern | Gruppe B | 60 | 30 | 60 | [Profil öffnen](https://zukoai.de/uni/wuerzburg) |
+| Uni Würzburg | Bayern | Gruppe B | 35 | 100 | 60 | [Profil öffnen](https://zukoai.de/uni/wuerzburg) |
 | Charité Berlin | Berlin | Gruppe A | 20 | 60 | 50 | [Profil öffnen](https://zukoai.de/uni/charite-berlin) |
 | Uni Hamburg (UKE) | Hamburg | Gruppe A | 40 | 40 | 80 | [Profil öffnen](https://zukoai.de/uni/hamburg-uke) |
 | Uni Frankfurt | Hessen | Gruppe B | 45 | 50 | 90 | [Profil öffnen](https://zukoai.de/uni/frankfurt) |
@@ -75,8 +81,9 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Stand: November 2026) zu de
 
 - `tmsnat-2027-fakultaeten.json` — Vollständiger JSON-Datensatz inklusive aller AdH- und ZEQ-Unterquoten sowie wörtlicher Primärquellen-Belege.
 - `tmsnat-2027-fakultaeten.csv` — Flache UTF-8-Tabelle für Tabellenkalkulationen, R, Python und Pandas.
-- `CITATION.cff` — Maschinenlesbare Zitierdatei inklusive CERN Zenodo DOI (`10.5281/zenodo.24613730`).
+- `tmsnat-2027-fakultaeten.parquet` — Dieselbe flache Tabelle als Parquet-Datei.
+- `CITATION.cff` — Maschinenlesbare Zitierdatei inklusive CERN Zenodo DOI (`10.5281/zenodo.25596880`).
 
 ## Lizenz
 
-Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Namensnennung: *Shashank Narayan Shetty, ZukoAI ([https://zukoai.de/datensatz](https://zukoai.de/datensatz)), DOI: 10.5281/zenodo.24613730*.
+Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Namensnennung: *Team ZukoAI ([https://zukoai.de/datensatz](https://zukoai.de/datensatz)), DOI: 10.5281/zenodo.25596880*.
