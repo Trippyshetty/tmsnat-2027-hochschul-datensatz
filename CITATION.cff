@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Bitte zitieren Sie diesen offenen Hochschul-Datensatz wie folgt:"
 title: "TMSnat 2027 & AdH/ZEQ-Auswahlsatzungen aller 38 staatlichen Medizin-Fakultäten in Deutschland"
-version: "1.1.0"
-doi: "10.5281/zenodo.25596880"
-date-released: 2026-12-24
+version: "1.2.0"
+doi: "10.5281/zenodo.25652752"
+date-released: 2026-12-26
 url: "https://zukoai.de/datensatz"
 repository-code: "https://github.com/Trippyshetty/tmsnat-2027-hochschul-datensatz"
 license: CC-BY-4.0
