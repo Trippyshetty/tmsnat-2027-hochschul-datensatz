@@ -4,6 +4,7 @@
 
 Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.0, Stand: 26. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
 
+- **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/](https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/)
 ## Kanonische Web-Anwendungen & Zitierlinks
 
 - **Kanonische Datensatz-Dokumentation & Download:** [https://zukoai.de/datensatz](https://zukoai.de/datensatz)
