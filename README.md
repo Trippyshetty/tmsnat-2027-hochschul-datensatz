@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652752.svg)](https://doi.org/10.5281/zenodo.25652752)
 
-Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.0, Stand: 26. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
+Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.1, Stand: 26. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
+
+> **Version 1.2.1** ergänzt die Übergangsregel der JGU Mainz (TMS und TMSnat zum WiSe 2027/28, das bessere Ergebnis zählt) und einen neuen Quellenlink für Freiburg. Der DOI verweist auf die bei Zenodo archivierte Version 1.2.0.
 
 - **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/](https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/)
 ## Kanonische Web-Anwendungen & Zitierlinks
@@ -28,13 +30,18 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.0, Stand: 26. D
 2. **Keine erfundenen Grenzwerte:** Für den geplanten TMSnat existieren vor der ersten Durchführung im Mai 2027 keine historischen Auswahlgrenzen. Es werden bewusst keine spekulativen NC- oder Zulassungswahrscheinlichkeiten ausgewiesen.
 3. **Primärquellen-Verknüpfung:** Jeder Datensatz verweist direkt auf die amtlichen Mitteilungsblätter, Auswahlsatzungen und Hochschulstart-Dokumente.
 
+## Änderungen in Version 1.2.1 (26. Dezember 2026)
+
+- **JGU Mainz:** Zum WiSe 2027/28 zählt das bessere Ergebnis aus TMS und TMSnat (Bewerbungsseite der JGU). Informationen zur Regel ab dem SoSe 2028 sind für Januar 2027 angekündigt.
+- **Freiburg:** neuer Quellenlink, Regel unverändert.
+
 ## Änderungen in Version 1.2.0 (26. Dezember 2026)
 
 - **Heidelberg und Mannheim:** Im WiSe 2027/28 und WiSe 2028/29 zählt in AdH und ZEQ das bessere Ergebnis aus TMS und TMSnat (Mitteilungsblatt Nr. 16/2026 vom 27.07.2026). Version 1.1.0 nannte noch die Regel vor dieser Änderung (AdH nur TMSnat).
 - **Kiel:** Vom WiSe 2027/28 bis zum WiSe 2029/30 zählt das bessere Ergebnis (Zweite Änderungssatzung vom 18.11.2026). Kiel steht jetzt in Gruppe A.
 - **TU Dresden:** Ausnahme ergänzt. Für das Auswahlgespräch 2027 im Modellstudiengang wird der bisherige TMS benötigt.
 - Neu: Felder zur Übergangsregel jeder Fakultät (Kategorie, Status, Regel, spätere Semester, Prüfdatum, Quelle).
-- Bitte Version 1.2.0 verwenden, ältere Versionen enthalten überholte Regeln.
+- Bitte Version 1.2.1 verwenden, ältere Versionen enthalten überholte Regeln.
 
 ## Änderungen in Version 1.1.0 (24. Dezember 2026)
 
