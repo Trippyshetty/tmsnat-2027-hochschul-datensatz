@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652752.svg)](https://doi.org/10.5281/zenodo.25652752)
 
-Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.1, Stand: 26. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
+Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.2, Stand: 27. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
 
-> **Version 1.2.1** ergänzt die Übergangsregel der JGU Mainz (TMS und TMSnat zum WiSe 2027/28, das bessere Ergebnis zählt) und einen neuen Quellenlink für Freiburg. Der DOI verweist auf die bei Zenodo archivierte Version 1.2.0.
+> **Version 1.2.2** ergänzt die Übergangsregeln von Duisburg-Essen, Erlangen-Nürnberg und Ulm (geplant) sowie seit 1.2.1 die der JGU Mainz: Zum WiSe 2027/28 zählt dort das bessere Ergebnis aus TMS und TMSnat. Der DOI verweist auf die bei Zenodo archivierte Version 1.2.0.
 
 - **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/](https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/)
 ## Kanonische Web-Anwendungen & Zitierlinks
@@ -30,6 +30,12 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.1, Stand: 26. D
 2. **Keine erfundenen Grenzwerte:** Für den geplanten TMSnat existieren vor der ersten Durchführung im Mai 2027 keine historischen Auswahlgrenzen. Es werden bewusst keine spekulativen NC- oder Zulassungswahrscheinlichkeiten ausgewiesen.
 3. **Primärquellen-Verknüpfung:** Jeder Datensatz verweist direkt auf die amtlichen Mitteilungsblätter, Auswahlsatzungen und Hochschulstart-Dokumente.
 
+## Änderungen in Version 1.2.2 (27. Dezember 2026)
+
+- **Duisburg-Essen:** Zum WiSe 2027/28 und WiSe 2028/29 zählt das bessere Ergebnis aus TMS und TMSnat, ab dem WiSe 2029/30 nur der TMSnat.
+- **Erlangen-Nürnberg:** Zum WiSe 2027/28 und SoSe 2028 zählt das bessere Ergebnis, ab dem WiSe 2028/29 nur der TMSnat. Neue AdH-Punkte ab dem WiSe 2027/28 (Satzung in der Fassung vom 30.09.2026).
+- **Ulm:** Geplant ist, dass das bessere Ergebnis bis zum WiSe 2028/29 zählt.
+
 ## Änderungen in Version 1.2.1 (26. Dezember 2026)
 
 - **JGU Mainz:** Zum WiSe 2027/28 zählt das bessere Ergebnis aus TMS und TMSnat (Bewerbungsseite der JGU). Informationen zur Regel ab dem SoSe 2028 sind für Januar 2027 angekündigt.
@@ -41,7 +47,7 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.1, Stand: 26. D
 - **Kiel:** Vom WiSe 2027/28 bis zum WiSe 2029/30 zählt das bessere Ergebnis (Zweite Änderungssatzung vom 18.11.2026). Kiel steht jetzt in Gruppe A.
 - **TU Dresden:** Ausnahme ergänzt. Für das Auswahlgespräch 2027 im Modellstudiengang wird der bisherige TMS benötigt.
 - Neu: Felder zur Übergangsregel jeder Fakultät (Kategorie, Status, Regel, spätere Semester, Prüfdatum, Quelle).
-- Bitte Version 1.2.1 verwenden, ältere Versionen enthalten überholte Regeln.
+- Bitte Version 1.2.2 verwenden, ältere Versionen enthalten überholte Regeln.
 
 ## Änderungen in Version 1.1.0 (24. Dezember 2026)
 
@@ -59,7 +65,7 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.1, Stand: 26. D
 | Uni Heidelberg in Mannheim | Baden-Württemberg | Gruppe A | 46 | 44 | 90 | [Profil öffnen](https://zukoai.de/uni/heidelberg-mannheim) |
 | Uni Tübingen | Baden-Württemberg | Gruppe B | 44 | 43 | 70 | [Profil öffnen](https://zukoai.de/uni/tuebingen) |
 | Uni Ulm | Baden-Württemberg | Gruppe B | 46 | 44 | 90 | [Profil öffnen](https://zukoai.de/uni/ulm) |
-| FAU Erlangen-Nürnberg | Bayern | Gruppe B | 60 | 35 | 60 | [Profil öffnen](https://zukoai.de/uni/erlangen-nuernberg) |
+| FAU Erlangen-Nürnberg | Bayern | Gruppe B | 35 | 100 | 60 | [Profil öffnen](https://zukoai.de/uni/erlangen-nuernberg) |
 | LMU München | Bayern | Gruppe B | 51 | 24 | 60 | [Profil öffnen](https://zukoai.de/uni/lmu-muenchen) |
 | TU München | Bayern | Gruppe B | 51 | 24 | 60 | [Profil öffnen](https://zukoai.de/uni/tum-muenchen) |
 | Uni Augsburg | Bayern | Gruppe B | 25 | 100 | 60 | [Profil öffnen](https://zukoai.de/uni/augsburg) |
