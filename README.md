@@ -1,15 +1,15 @@
 # TMSnat 2027 & AdH/ZEQ-Gewichtungen aller 38 staatlichen Medizin-Fakultäten in Deutschland (Open Data)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652752.svg)](https://doi.org/10.5281/zenodo.25652752)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755098.svg)](https://doi.org/10.5281/zenodo.25755098)
 
 Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.2, Stand: 27. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
 
-> **Version 1.2.2** ergänzt die Übergangsregeln von Duisburg-Essen, Erlangen-Nürnberg und Ulm (geplant) sowie seit 1.2.1 die der JGU Mainz: Zum WiSe 2027/28 zählt dort das bessere Ergebnis aus TMS und TMSnat. Der DOI verweist auf die bei Zenodo archivierte Version 1.2.0.
-
-- **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/](https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/)
 ## Kanonische Web-Anwendungen & Zitierlinks
 
 - **Kanonische Datensatz-Dokumentation & Download:** [https://zukoai.de/datensatz](https://zukoai.de/datensatz)
+- **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/](https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/)
+- **HTML-Referenztabelle mit Satzungslinks:** [https://zukoai.de/daten/tmsnat-2027-adh](https://zukoai.de/daten/tmsnat-2027-adh)
+- **Themenkatalog zum geplanten TMSnat 2027:** [https://zukoai.de/themenkatalog](https://zukoai.de/themenkatalog)
 - **90-Tage-Leitfaden zur TMSnat Vorbereitung 2027:** [https://zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung)
 - **TMSnat vs. alter TMS 2027 (vollständige Änderungs-Matrix):** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
 - **TMSnat Vorbereitung im Vergleich (Bücher, Kurse & KI-Coach):** [https://zukoai.de/tmsnat-vorbereitung-vergleich](https://zukoai.de/tmsnat-vorbereitung-vergleich)
@@ -19,7 +19,7 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.2, Stand: 27. D
 - **Kostenloses Einbettungs-Widget für Fachschaften & Schulen:** [https://zukoai.de/widget](https://zukoai.de/widget)
 - **Alle 7 kostenlosen TMSnat-Browser-Trainer (ohne Anmeldung, null Cookies):** [https://zukoai.de/tools](https://zukoai.de/tools)
 - **Überblick zum geplanten TMSnat 2027:** [https://zukoai.de/tmsnat-2027](https://zukoai.de/tmsnat-2027)
-- **CERN Zenodo Archiv (DOI):** [https://doi.org/10.5281/zenodo.25652752](https://doi.org/10.5281/zenodo.25652752)
+- **CERN Zenodo Archiv (DOI):** [https://doi.org/10.5281/zenodo.25755098](https://doi.org/10.5281/zenodo.25755098)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz](https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz)
 
 ## Methodik & Quellen-Strenge
@@ -104,8 +104,8 @@ Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.2, Stand: 27. D
 - `tmsnat-2027-fakultaeten.json` — Vollständiger JSON-Datensatz inklusive aller AdH- und ZEQ-Unterquoten sowie wörtlicher Primärquellen-Belege.
 - `tmsnat-2027-fakultaeten.csv` — Flache UTF-8-Tabelle für Tabellenkalkulationen, R, Python und Pandas.
 - `tmsnat-2027-fakultaeten.parquet` — Dieselbe flache Tabelle als Parquet-Datei.
-- `CITATION.cff` — Maschinenlesbare Zitierdatei inklusive CERN Zenodo DOI (`10.5281/zenodo.25652752`).
+- `CITATION.cff` — Maschinenlesbare Zitierdatei inklusive CERN Zenodo DOI (`10.5281/zenodo.25755098`).
 
 ## Lizenz
 
-Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Namensnennung: *Team ZukoAI ([https://zukoai.de/datensatz](https://zukoai.de/datensatz)), DOI: 10.5281/zenodo.25652752*.
+Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Namensnennung: *Team ZukoAI ([https://zukoai.de/datensatz](https://zukoai.de/datensatz)), DOI: 10.5281/zenodo.25755098*.
