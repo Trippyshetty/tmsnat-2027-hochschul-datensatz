@@ -1,0 +1,25 @@
+{
+  "name": "tmsnat-2027-adh-dataset",
+  "title": "TMSnat 2027 & Medizinstudium AdH/ZEQ-Übergangsregeln aller 38 staatlichen Fakultäten",
+  "version": "1.3.0",
+  "homepage": "https://zukoai.de/daten/tmsnat-2027-adh",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "adh-2027-json",
+      "path": "adh-2027.json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "adh-2027-csv",
+      "path": "adh-2027.csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

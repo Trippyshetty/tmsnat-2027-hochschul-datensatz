@@ -1,111 +1,86 @@
-# TMSnat 2027 & AdH/ZEQ-Gewichtungen aller 38 staatlichen Medizin-Fakultäten in Deutschland (Open Data)
+# TMSnat 2027 & Medizinstudium AdH-Datensatz (38 Fakultäten · v1.3.0 · CC-BY-4.0)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755098.svg)](https://doi.org/10.5281/zenodo.25755098)
+Offener, quellenbelegter Referenzdatensatz (`adh-2027.json` & `adh-2027.csv`, Lizenz **CC-BY-4.0**) zum geplanten Übergang vom bisherigen **TMS** und **HAM-Nat** auf den gemeinsamen Studieneignungstest **TMSnat 2027** an allen **38 staatlichen medizinischen Fakultäten** in Deutschland.
 
-Quellenbasierter Open-Data-Datensatz (**CC-BY-4.0**, Version 1.2.2, Stand: 27. Dezember 2026) zu den Auswahlkriterien der **38 staatlichen medizinischen Fakultäten** (Humanmedizin Staatsexamen) in Deutschland beim Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest **TMSnat** (erste geplante Durchführung: 08./09. Mai 2027).
+- **Vollständige Web-Referenztabelle & Satzungslinks:** [https://zukoai.de/daten/tmsnat-2027-adh](https://zukoai.de/daten/tmsnat-2027-adh)
+- **Kostenloser AdH- & ZEQ-Gewichtungsrechner (cookiefrei):** [https://zukoai.de/adh-rechner](https://zukoai.de/adh-rechner)
+- **Interaktiver TMSnat 2027 Themenkatalog (7 Untertests & 20 Fachthemen):** [https://zukoai.de/themenkatalog](https://zukoai.de/themenkatalog)
+- **Alte TMS-Bücher vs. TMSnat 2027 (40-Fragen-NaWi-Lücke):** [https://zukoai.de/tms-vs-tmsnat-2027](https://zukoai.de/tms-vs-tmsnat-2027)
+- **HAM-Nat Ablösung 2027 (Hamburg & Magdeburg):** [https://zukoai.de/ham-nat-wird-tmsnat-2027](https://zukoai.de/ham-nat-wird-tmsnat-2027)
+- **Kostenlose Android-Begleit-App (werbefrei, offline-fähig):** [Google Play (de.zukoai.app)](https://play.google.com/store/apps/details?id=de.zukoai.app)
 
-## Kanonische Web-Anwendungen & Zitierlinks
+---
 
-- **Kanonische Datensatz-Dokumentation & Download:** [https://zukoai.de/datensatz](https://zukoai.de/datensatz)
-- **Statische HTML-Dokumentation (GitHub Pages):** [https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/](https://trippyshetty.github.io/tmsnat-2027-hochschul-datensatz/)
-- **HTML-Referenztabelle mit Satzungslinks:** [https://zukoai.de/daten/tmsnat-2027-adh](https://zukoai.de/daten/tmsnat-2027-adh)
-- **Themenkatalog zum geplanten TMSnat 2027:** [https://zukoai.de/themenkatalog](https://zukoai.de/themenkatalog)
-- **90-Tage-Leitfaden zur TMSnat Vorbereitung 2027:** [https://zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung)
-- **TMSnat vs. alter TMS 2027 (vollständige Änderungs-Matrix):** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
-- **TMSnat Vorbereitung im Vergleich (Bücher, Kurse & KI-Coach):** [https://zukoai.de/tmsnat-vorbereitung-vergleich](https://zukoai.de/tmsnat-vorbereitung-vergleich)
-- **Untertest Naturwissenschaftliche Kenntnisse (40 Aufgaben / 60 Min.):** [https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse](https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse)
-- **Kostenlose TMSnat Anki-Decks (.apkg & AnkiWeb Code 1865597710):** [https://zukoai.de/anki-decks](https://zukoai.de/anki-decks)
-- **Interaktiver 38-Fakultäten AdH- & ZEQ-Gewichtungsrechner:** [https://zukoai.de/adh-rechner](https://zukoai.de/adh-rechner)
-- **Kostenloses Einbettungs-Widget für Fachschaften & Schulen:** [https://zukoai.de/widget](https://zukoai.de/widget)
-- **Alle 7 kostenlosen TMSnat-Browser-Trainer (ohne Anmeldung, null Cookies):** [https://zukoai.de/tools](https://zukoai.de/tools)
-- **Überblick zum geplanten TMSnat 2027:** [https://zukoai.de/tmsnat-2027](https://zukoai.de/tmsnat-2027)
-- **CERN Zenodo Archiv (DOI):** [https://doi.org/10.5281/zenodo.25755098](https://doi.org/10.5281/zenodo.25755098)
-- **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz](https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz)
+## Geplante Eckdaten zum TMSnat 2027 (Stand 30.12.2026)
 
-## Methodik & Quellen-Strenge
+| Kennzahl | Geplanter Stand (laut [service.tmsnat.org](https://service.tmsnat.org/info/anmeldung/termine)) |
+| --- | --- |
+| **Frühjahr: geplante Testtage** | **8. und 9. Mai 2027** |
+| **Frühjahr: Anmeldung (Ausschlussfrist)** | 2. Februar 2027, 5 Uhr, bis 2. März 2027, 24 Uhr |
+| **Frühjahr: Ergebnisse** | 30. Juni 2027 |
+| **Herbst: geplante Testtage** | **6. und 7. November 2027** |
+| **Herbst: Anmeldung (Ausschlussfrist)** | 3. August 2027, 5 Uhr, bis 31. August 2027, 24 Uhr |
+| **Herbst: Ergebnisse** | 20. Dezember 2027 |
+| **Aufgabenumfang & Nettozeit** | **156 Aufgaben** in **298 Minuten** (7 Aufgabengruppen) |
+| **Geplante Teilnahmegebühr** | **100 Euro**, zahlbar per PayPal oder Kreditkarte |
+| **Gültigkeit des Ergebnisses** | 26 Monate |
+| **Ergebnisskala (Standardwert)** | 70 bis 130 (Mittelwert 100, Standardabweichung 10) |
+| **Themenkatalog NaWi (Stand 08.12.2026)** | [Themenkatalog-NAT.pdf](https://service.tmsnat.org/docs/Themenkatalog-NAT.pdf) |
+| **Wiederholbarkeit** | Beliebig oft wiederholbar |
+| **Neu ab 2027** | *Naturwissenschaftliche Kenntnisse* (40 Aufg. / 60 Min.) & *Arithmetisches Problemlösen* (16 Aufg. / 25 Min.) |
+| **Fakten lernen (geplant)** | 15 Personen in 6 Minuten einprägen, 50 Minuten Textverständnis, danach 20 Fragen in 7 Minuten |
+| **Entfallen gegenüber Alt-TMS** | *Muster zuordnen*, *Schlauchfiguren*, *Figuren lernen* (*Fakten lernen* bleibt erhalten) |
 
-1. **Strikte Trennung nach Satzungsstand (Gruppe A vs. Gruppe B):**
-   - **Gruppe A (8 Fakultäten):** Beschlossene oder von der Fakultät angekündigte TMSnat-Regelungen ab Wintersemester 2027/28 (Heidelberg, Mannheim, Kiel, Freiburg, Münster, Charité Berlin, UKE Hamburg, RWTH Aachen).
-   - **Gruppe B (30 Fakultäten):** Verifizierte 100-Punkte-Gewichtungstabellen laut Hochschulstart-Übersicht für das Wintersemester 2026/27. Ob schon eine Übergangsregel veröffentlicht ist, steht in den Feldern `transition_rule_*`.
-2. **Keine erfundenen Grenzwerte:** Für den geplanten TMSnat existieren vor der ersten Durchführung im Mai 2027 keine historischen Auswahlgrenzen. Es werden bewusst keine spekulativen NC- oder Zulassungswahrscheinlichkeiten ausgewiesen.
-3. **Primärquellen-Verknüpfung:** Jeder Datensatz verweist direkt auf die amtlichen Mitteilungsblätter, Auswahlsatzungen und Hochschulstart-Dokumente.
+---
 
-## Änderungen in Version 1.2.2 (27. Dezember 2026)
+## Alle 38 staatlichen Medizin-Fakultäten im Überblick
 
-- **Duisburg-Essen:** Zum WiSe 2027/28 und WiSe 2028/29 zählt das bessere Ergebnis aus TMS und TMSnat, ab dem WiSe 2029/30 nur der TMSnat.
-- **Erlangen-Nürnberg:** Zum WiSe 2027/28 und SoSe 2028 zählt das bessere Ergebnis, ab dem WiSe 2028/29 nur der TMSnat. Neue AdH-Punkte ab dem WiSe 2027/28 (Satzung in der Fassung vom 30.09.2026).
-- **Ulm:** Geplant ist, dass das bessere Ergebnis bis zum WiSe 2028/29 zählt.
+| Medizinische Fakultät | Bundesland | Übergangsregel zum WiSe 2027/28 | Geprüft am |
+| --- | --- | --- | --- |
+| [Universität Münster](https://zukoai.de/uni/muenster) | NRW | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-18 |
+| [Universität Göttingen (UMG)](https://zukoai.de/uni/goettingen) | Niedersachsen | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-18 |
+| [Universität Tübingen](https://zukoai.de/uni/tuebingen) | Baden-Württemberg | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-18 |
+| [TU Dresden](https://zukoai.de/uni/tu-dresden) | Sachsen | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-26 |
+| [Universität Halle-Wittenberg](https://zukoai.de/uni/halle-wittenberg) | Sachsen-Anhalt | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-18 |
+| [Charité – Universitätsmedizin Berlin](https://zukoai.de/uni/charite-berlin) | Berlin | Nur noch TMSnat | 2026-12-19 |
+| [Universität Heidelberg (Medizinische Fakultät Heidelberg)](https://zukoai.de/uni/heidelberg) | Baden-Württemberg | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-26 |
+| [Universität Heidelberg (Medizinische Fakultät Mannheim)](https://zukoai.de/uni/heidelberg-mannheim) | Baden-Württemberg | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-26 |
+| [Universität Freiburg](https://zukoai.de/uni/freiburg) | Baden-Württemberg | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [Universität Ulm](https://zukoai.de/uni/ulm) | Baden-Württemberg | TMS oder TMSnat, das bessere Ergebnis zählt (geplant) | 2026-12-27 |
+| [Universität Hamburg (UKE)](https://zukoai.de/uni/hamburg-uke) | Hamburg | TMSnat und HAM-Nat, kein TMS (geplant) | 2026-12-19 |
+| [Universität Kiel (CAU)](https://zukoai.de/uni/kiel) | Schleswig-Holstein | TMS oder TMSnat, das bessere Ergebnis zählt (beschlossen) | 2026-12-26 |
+| [Universität zu Lübeck](https://zukoai.de/uni/luebeck) | Schleswig-Holstein | TMS oder TMSnat, das bessere Ergebnis zählt (beschlossen) | 2026-12-19 |
+| [Medizinische Hochschule Hannover (MHH)](https://zukoai.de/uni/mhh-hannover) | Niedersachsen | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [LMU München](https://zukoai.de/uni/lmu-muenchen) | Bayern | Übergangsregel noch ausstehend | 2026-12-19 |
+| [TU München (TUM)](https://zukoai.de/uni/tum-muenchen) | Bayern | Übergangsregel noch ausstehend | 2026-12-19 |
+| [FAU Erlangen-Nürnberg](https://zukoai.de/uni/erlangen-nuernberg) | Bayern | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-27 |
+| [Universität Würzburg](https://zukoai.de/uni/wuerzburg) | Bayern | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [Universität Regensburg](https://zukoai.de/uni/regensburg) | Bayern | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [Universität Augsburg](https://zukoai.de/uni/augsburg) | Bayern | TMS und TMSnat zugelassen (geplant) | 2026-12-19 |
+| [Goethe-Universität Frankfurt](https://zukoai.de/uni/frankfurt) | Hessen | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Mainz](https://zukoai.de/uni/mainz) | Rheinland-Pfalz | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-26 |
+| [Universität zu Köln](https://zukoai.de/uni/koeln) | NRW | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Bonn](https://zukoai.de/uni/bonn) | NRW | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [RWTH Aachen](https://zukoai.de/uni/rwth-aachen) | NRW | TMS und TMSnat zugelassen | 2026-12-19 |
+| [Ruhr-Universität Bochum](https://zukoai.de/uni/bochum) | NRW | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Duisburg-Essen](https://zukoai.de/uni/duisburg-essen) | NRW | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-27 |
+| [Universität Düsseldorf (HHU)](https://zukoai.de/uni/duesseldorf) | NRW | AdH mit TMS oder TMSnat, ZEQ nur TMSnat | 2026-12-19 |
+| [Universität Bielefeld](https://zukoai.de/uni/bielefeld) | NRW | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [Universität Oldenburg](https://zukoai.de/uni/oldenburg) | Niedersachsen | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [Universität Gießen](https://zukoai.de/uni/giessen) | Hessen | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Marburg](https://zukoai.de/uni/marburg) | Hessen | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Jena](https://zukoai.de/uni/jena) | Thüringen | TMS oder TMSnat, das bessere Ergebnis zählt | 2026-12-19 |
+| [Universität Leipzig](https://zukoai.de/uni/leipzig) | Sachsen | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Rostock](https://zukoai.de/uni/rostock) | Mecklenburg-Vorpommern | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Greifswald](https://zukoai.de/uni/greifswald) | Mecklenburg-Vorpommern | Übergangsregel noch ausstehend | 2026-12-19 |
+| [Universität Magdeburg](https://zukoai.de/uni/magdeburg) | Sachsen-Anhalt | TMSnat und HAM-Nat, kein TMS | 2026-12-19 |
+| [Universität des Saarlandes](https://zukoai.de/uni/saarland) | Saarland | TMS und TMSnat zugelassen (geplant) | 2026-12-19 |
+| [Medizinische Universität Lausitz – Carl Thiem](https://zukoai.de/uni/cottbus) | Brandenburg | AdH nur TMSnat, ZEQ noch mit TMS | 2026-12-26 |
 
-## Änderungen in Version 1.2.1 (26. Dezember 2026)
+> **Rechtlicher Hinweis:** ZukoAI ist ein unabhängiges Bildungs- und Open-Data-Projekt und steht in keiner Verbindung zu heiTEST, der ITB Consulting GmbH, Hochschulstart oder einzelnen Universitäten. Rechtsverbindlich ist ausschließlich die jeweils aktuelle Auswahlsatzung der Hochschule.
 
-- **JGU Mainz:** Zum WiSe 2027/28 zählt das bessere Ergebnis aus TMS und TMSnat (Bewerbungsseite der JGU). Informationen zur Regel ab dem SoSe 2028 sind für Januar 2027 angekündigt.
-- **Freiburg:** neuer Quellenlink, Regel unverändert.
+## Zitierhinweis (CC-BY-4.0)
 
-## Änderungen in Version 1.2.0 (26. Dezember 2026)
-
-- **Heidelberg und Mannheim:** Im WiSe 2027/28 und WiSe 2028/29 zählt in AdH und ZEQ das bessere Ergebnis aus TMS und TMSnat (Mitteilungsblatt Nr. 16/2026 vom 27.07.2026). Version 1.1.0 nannte noch die Regel vor dieser Änderung (AdH nur TMSnat).
-- **Kiel:** Vom WiSe 2027/28 bis zum WiSe 2029/30 zählt das bessere Ergebnis (Zweite Änderungssatzung vom 18.11.2026). Kiel steht jetzt in Gruppe A.
-- **TU Dresden:** Ausnahme ergänzt. Für das Auswahlgespräch 2027 im Modellstudiengang wird der bisherige TMS benötigt.
-- Neu: Felder zur Übergangsregel jeder Fakultät (Kategorie, Status, Regel, spätere Semester, Prüfdatum, Quelle).
-- Bitte Version 1.2.2 verwenden, ältere Versionen enthalten überholte Regeln.
-
-## Änderungen in Version 1.1.0 (24. Dezember 2026)
-
-- **Uni Würzburg:** Die AdH-Punkte folgen jetzt der Hochschulzulassungssatzung in der Fassung vom 07.05.2026. 15 % der AdH-Plätze gehen allein nach dem Test, 85 % nach Abitur (max. 35), Test (max. 60) und Dienst (max. 5).
-- **Uni Oldenburg:** Die AdH-Punkte folgen jetzt der Bewerbungsseite der Universität. AdH-1 (60 %): Abitur 50, Test 40, Ausbildung 10. AdH-2 (40 %): Abitur 50, Test 47, Dienst 3.
-- Version 1.0.0 enthielt für beide Standorte ältere Werte.
-- Neu: Tabelle zusätzlich als Parquet-Datei.
-
-## Übersicht aller 38 staatlichen Medizin-Fakultäten
-
-| Fakultät | Bundesland | Kohorte | Max. HZB (AdH) | Max. Test (AdH) | Max. Test (ZEQ) | Einzelprofil mit Primärquellen |
-| :--- | :--- | :---: | ---: | ---: | ---: | :--- |
-| Uni Freiburg | Baden-Württemberg | Gruppe A | 41 | 43 | 60 | [Profil öffnen](https://zukoai.de/uni/freiburg) |
-| Uni Heidelberg | Baden-Württemberg | Gruppe A | 46 | 44 | 90 | [Profil öffnen](https://zukoai.de/uni/heidelberg) |
-| Uni Heidelberg in Mannheim | Baden-Württemberg | Gruppe A | 46 | 44 | 90 | [Profil öffnen](https://zukoai.de/uni/heidelberg-mannheim) |
-| Uni Tübingen | Baden-Württemberg | Gruppe B | 44 | 43 | 70 | [Profil öffnen](https://zukoai.de/uni/tuebingen) |
-| Uni Ulm | Baden-Württemberg | Gruppe B | 46 | 44 | 90 | [Profil öffnen](https://zukoai.de/uni/ulm) |
-| FAU Erlangen-Nürnberg | Bayern | Gruppe B | 35 | 100 | 60 | [Profil öffnen](https://zukoai.de/uni/erlangen-nuernberg) |
-| LMU München | Bayern | Gruppe B | 51 | 24 | 60 | [Profil öffnen](https://zukoai.de/uni/lmu-muenchen) |
-| TU München | Bayern | Gruppe B | 51 | 24 | 60 | [Profil öffnen](https://zukoai.de/uni/tum-muenchen) |
-| Uni Augsburg | Bayern | Gruppe B | 25 | 100 | 60 | [Profil öffnen](https://zukoai.de/uni/augsburg) |
-| Uni Regensburg | Bayern | Gruppe B | 60 | 30 | 60 | [Profil öffnen](https://zukoai.de/uni/regensburg) |
-| Uni Würzburg | Bayern | Gruppe B | 35 | 100 | 60 | [Profil öffnen](https://zukoai.de/uni/wuerzburg) |
-| Charité Berlin | Berlin | Gruppe A | 20 | 60 | 50 | [Profil öffnen](https://zukoai.de/uni/charite-berlin) |
-| Uni Hamburg (UKE) | Hamburg | Gruppe A | 40 | 40 | 80 | [Profil öffnen](https://zukoai.de/uni/hamburg-uke) |
-| Uni Frankfurt | Hessen | Gruppe B | 45 | 50 | 90 | [Profil öffnen](https://zukoai.de/uni/frankfurt) |
-| Uni Gießen | Hessen | Gruppe B | 49 | 41 | 90 | [Profil öffnen](https://zukoai.de/uni/giessen) |
-| Uni Marburg | Hessen | Gruppe B | 50 | 40 | 80 | [Profil öffnen](https://zukoai.de/uni/marburg) |
-| Uni Greifswald | Mecklenburg-Vorpommern | Gruppe B | 10 | 20 | 100 | [Profil öffnen](https://zukoai.de/uni/greifswald) |
-| Uni Rostock | Mecklenburg-Vorpommern | Gruppe B | 48 | 46 | 100 | [Profil öffnen](https://zukoai.de/uni/rostock) |
-| MHH Hannover | Niedersachsen | Gruppe B | 30 | 50 | 35 | [Profil öffnen](https://zukoai.de/uni/mhh-hannover) |
-| Uni Göttingen | Niedersachsen | Gruppe B | 60 | 30 | 60 | [Profil öffnen](https://zukoai.de/uni/goettingen) |
-| Uni Oldenburg | Niedersachsen | Gruppe B | 50 | 47 | 30 | [Profil öffnen](https://zukoai.de/uni/oldenburg) |
-| Ruhr-Uni Bochum | Nordrhein-Westfalen | Gruppe B | 60 | 35 | 100 | [Profil öffnen](https://zukoai.de/uni/bochum) |
-| RWTH Aachen | Nordrhein-Westfalen | Gruppe A | 95 | 70 | 50 | [Profil öffnen](https://zukoai.de/uni/rwth-aachen) |
-| Uni Bielefeld | Nordrhein-Westfalen | Gruppe B | 90 | 50 | 100 | [Profil öffnen](https://zukoai.de/uni/bielefeld) |
-| Uni Bonn | Nordrhein-Westfalen | Gruppe B | 60 | 35 | 100 | [Profil öffnen](https://zukoai.de/uni/bonn) |
-| Uni Duisburg-Essen | Nordrhein-Westfalen | Gruppe B | 40 | 40 | 30 | [Profil öffnen](https://zukoai.de/uni/duisburg-essen) |
-| Uni Düsseldorf | Nordrhein-Westfalen | Gruppe B | 48 | 48 | 100 | [Profil öffnen](https://zukoai.de/uni/duesseldorf) |
-| Uni Köln | Nordrhein-Westfalen | Gruppe B | 45 | 45 | 100 | [Profil öffnen](https://zukoai.de/uni/koeln) |
-| Uni Münster | Nordrhein-Westfalen | Gruppe A | 56 | 40 | 90 | [Profil öffnen](https://zukoai.de/uni/muenster) |
-| Uni Mainz | Rheinland-Pfalz | Gruppe B | 45 | 45 | 90 | [Profil öffnen](https://zukoai.de/uni/mainz) |
-| Uni des Saarlandes | Saarland | Gruppe B | 90 | 60 | 60 | [Profil öffnen](https://zukoai.de/uni/saarland) |
-| TU Dresden | Sachsen | Gruppe B | 30 | 20 | 50 | [Profil öffnen](https://zukoai.de/uni/tu-dresden) |
-| Uni Leipzig | Sachsen | Gruppe B | 60 | 30 | 90 | [Profil öffnen](https://zukoai.de/uni/leipzig) |
-| Uni Halle-Wittenberg | Sachsen-Anhalt | Gruppe B | 65 | 40 | 70 | [Profil öffnen](https://zukoai.de/uni/halle-wittenberg) |
-| Uni Magdeburg | Sachsen-Anhalt | Gruppe B | 95 | 55 | 50 | [Profil öffnen](https://zukoai.de/uni/magdeburg) |
-| Uni Kiel | Schleswig-Holstein | Gruppe A | 60 | 30 | 50 | [Profil öffnen](https://zukoai.de/uni/kiel) |
-| Uni Lübeck | Schleswig-Holstein | Gruppe B | 50 | 35 | 75 | [Profil öffnen](https://zukoai.de/uni/luebeck) |
-| Uni Jena | Thüringen | Gruppe B | 85 | 70 | 30 | [Profil öffnen](https://zukoai.de/uni/jena) |
-
-## Enthaltene Dateien
-
-- `tmsnat-2027-fakultaeten.json` — Vollständiger JSON-Datensatz inklusive aller AdH- und ZEQ-Unterquoten sowie wörtlicher Primärquellen-Belege.
-- `tmsnat-2027-fakultaeten.csv` — Flache UTF-8-Tabelle für Tabellenkalkulationen, R, Python und Pandas.
-- `tmsnat-2027-fakultaeten.parquet` — Dieselbe flache Tabelle als Parquet-Datei.
-- `CITATION.cff` — Maschinenlesbare Zitierdatei inklusive CERN Zenodo DOI (`10.5281/zenodo.25755098`).
-
-## Lizenz
-
-Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Namensnennung: *Team ZukoAI ([https://zukoai.de/datensatz](https://zukoai.de/datensatz)), DOI: 10.5281/zenodo.25755098*.
+```text
+Quelle: ZukoAI TMSnat-Datenbank (Version 1.3.0) — https://zukoai.de/daten/tmsnat-2027-adh
+```
